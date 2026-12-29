@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+output/
+**/output/
+*.log
+*state*.json
+doc_id_cache*.json
+facebook_cookies.json
+*.jsonl

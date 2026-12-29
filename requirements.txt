@@ -1,0 +1,9 @@
+beautifulsoup4>=4.15.0
+cryptography>=50.0.2
+iso4217parse>=0.6.2
+mini-racer>=0.14.1
+price-parser>=0.5.1
+pydantic>=2.14.3
+pynacl>=1.6.2
+requests>=2.31.0
+tzlocal>=5.4.5
